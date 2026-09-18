@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "context-pilot"
+version = "0.1.0"
+description = "Give spawned AI agents instant project context — eliminate the discovery tax"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "ContextPilot contributors"},
+]
+keywords = ["ai", "agents", "code-review", "context", "llm"]
+
+[project.scripts]
+contextpilot = "context_pilot.__main__:main"
+
+[tool.setuptools.package-data]
+"context_pilot" = ["skills/*.md"]

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Generated briefings are project-specific, not part of the tool repo
+docs/splatter-brief.md
